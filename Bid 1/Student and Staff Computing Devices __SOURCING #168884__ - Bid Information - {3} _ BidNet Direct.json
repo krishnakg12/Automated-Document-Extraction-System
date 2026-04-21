@@ -1,0 +1,64 @@
+{
+  "Bid Number": "JA-207652",
+  "Title": "Student and Staff Computing Devices",
+  "Due Date": null,
+  "Bid Submission Type": "Electronic submission is preferred; manual responses should have direct edits on the PDF with supporting documentation included for areas with insufficient space. Form 1295 must be submitted with the RFP response.",
+  "Term of Bid": "Quantities will be spread over the life of the contract.",
+  "Pre Bid Meeting": "A pre-bid call was held where the OEM warranty was discussed.",
+  "Installation": "All deliveries and deployments must incorporate white glove services, including asset decaling, asset reporting, etching, and delivery to varied locations. Etching is only required on Laptops. Desktops are not required to be secured. An onsite project manager will coordinate a schedule of deliveries with the Dallas ISD ED TECH department. Both etching and asset tagging are required for each device.",
+  "Bid Bond Requirement": null,
+  "Delivery Date": "Dallas ISD anticipates requesting quotes for different projects from awarded vendors starting in September of 2024. Awarded vendors must meet the deadline for the agreed delivery and coordinate a schedule with the Dallas ISD ED TECH department.",
+  "Payment Terms": null,
+  "Any Additional Documentation Required": [
+    "Additional warranty information and pricing (if different from minimum)",
+    "Additional non-warranty options",
+    "Form 1295 - Certificate of Interested Parties",
+    "Supporting documentation for responses exceeding PDF space",
+    "Attachments for various additional deployment service options (tier-based)",
+    "Attachment for discount percentages off catalog/list price for different tiers"
+  ],
+  "MFG for Registration": "OEM (Original Equipment Manufacturer)",
+  "Contract or Cooperative to use": null,
+  "Model_no": null,
+  "Part_no": null,
+  "Product": [
+    "Student and Staff Computing Devices",
+    "Display monitor \u2013 non-Touch",
+    "Laptops",
+    "Chromebooks",
+    "Windows laptops",
+    "AIO computers",
+    "Desktops",
+    "Tablets"
+  ],
+  "contact_info": null,
+  "company_name": "Dallas ISD",
+  "Bid Summary": "This Addendum No. 1 provides responses to vendor questions for RFP JA-207652 concerning Student and Staff Computing Devices. It clarifies requirements for product specifications (e.g., USB 3.1 for monitors, webcams for AIO Desktops, 65w chargers for Chrome laptops), warranty terms (minimum one-year for student Chromebooks, three-years for Windows laptops, all OEM-backed), and deployment services (including white glove services, etching on laptops, asset tagging, and coordination with Dallas ISD ED TECH). The addendum also states that the submission deadline will not be extended, and additional pricing/warranty options can be submitted as attachments. Deliveries are anticipated to begin in September 2024.",
+  "Product Specification": {
+    "Display Monitor": {
+      "USB Port": "Minimum 3.1, 3.2 permissible"
+    },
+    "Laptops": {
+      "Etching": "Required",
+      "Battery Life": "Based on manufacturer's specifications",
+      "Chargers (Chrome)": "Minimum 65w"
+    },
+    "Chromebooks": {
+      "Warranty": "Minimum one-year",
+      "Accidental Damage Protection": "Not required",
+      "Management": "Enrollment in Google Management required"
+    },
+    "Windows Laptops": {
+      "Warranty": "Minimum three-year",
+      "Management": "Autopilot required"
+    },
+    "AIO Desktops": {
+      "Webcam": "Required"
+    },
+    "General Device Requirements": {
+      "Warranty Type": "All warranties must be OEM (Original Equipment Manufacturer)",
+      "Hot Swap Stock": "Only for warranty work longer than 5 business days",
+      "Etching and Asset Tagging": "Both required for each device; etching is only required on Laptops, not stand-alone monitors or AIO computers."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "Bid Number": "#E20P4600040",
+  "Title": "Purchase Order Request for Proposals (PORFP) Hardware Master Contract",
+  "Due Date": "06/10/2024",
+  "Bid Submission Type": "Electronic via eMaryland Marketplace Advantage (eMMA)",
+  "Term of Bid": "90 days after the proposal due date",
+  "Pre Bid Meeting": null,
+  "Installation": null,
+  "Bid Bond Requirement": null,
+  "Delivery Date": "Within 45 days of Award",
+  "Payment Terms": "Email invoices to STOaccountspayable@treasurer.state.md.us within 10 days of equipment delivery. Invoices must include Contractor name, mailing address, social security number or Federal Tax ID number, phone number, PORFP number, date, invoice number, amount due, and proof of delivery including packing slip or delivery confirmation and equipment serial numbers.",
+  "Any Additional Documentation Required": [
+    "Mercury Affidavit",
+    "Warranty certificate or Affidavit (to be presented upon award)",
+    "Letter of Authorization (LOA) from the Manufacturer or Distributor (if requested)"
+  ],
+  "MFG for Registration": "Dell",
+  "Contract or Cooperative to use": "Desktop, Laptop and Tablet 2015 Master Contract, 060B5400007",
+  "Model_no": [
+    "Latitude 5550",
+    "WD22TB4"
+  ],
+  "Part_no": [
+    "CC7802"
+  ],
+  "Product": [
+    "Dell Latitude 5550",
+    "Dell Thunderbolt 4 Dock \u2013 WD22TB4"
+  ],
+  "contact_info": "Tamaira Hawkins, Phone: 410-260-7533, Email: thawkins@treasurer.state.md.us",
+  "company_name": "State Treasurer's Office/ Information Technology",
+  "Bid Summary": "This Purchase Order Request for Proposals (PORFP) is for the procurement of 30 Dell Latitude 5550 laptops (Microsoft Copilot ready) and 30 Dell Thunderbolt 4 Docks, along with a 3-year extended manufacturer's warranty. This is a Small Business Reserve Procurement, limited to Master Contractors awarded a contract under the Desktop, Laptop and Tablet 2015 Master Contract (060B5400007). Proposals are due on 06/10/2024 and must be submitted electronically via the eMaryland Marketplace Advantage (eMMA) system. The purpose is to refresh existing office laptops and accommodate new MD529 employees.",
+  "Product Specification": {
+    "Dell Latitude 5550": {
+      "Quantity": 30,
+      "Description": "Laptops must be Microsoft Copilot ready.",
+      "Proposal Due Date (for this item)": "06/10/2024"
+    },
+    "Dell Thunderbolt 4 Dock \u2013 WD22TB4": {
+      "Quantity": 30,
+      "Proposal Due Date (for this item)": "06/10/2024"
+    },
+    "Manufacturer's Extended Warranty": {
+      "Description": "Dell Limited Hardware Warranty Extended for all machines purchased - 3 Years",
+      "Deliverables": "Warranty certificate or Affidavit to be presented upon award",
+      "Start Date": "Date of Delivery",
+      "End Date": "3 years following the date of delivery"
+    },
+    "General Requirements": [
+      "Master Contractor must be an authorized reseller for Dell.",
+      "State reserves the right to request a Letter of Authorization (LOA) from the Manufacturer or Distributor.",
+      "Purchase new and unused equipment.",
+      "ENERGY STAR certified product.",
+      "Master Contractor shall not impose a restocking fee if an item is returned due to damage or incorrect product shipped."
+    ]
+  }
+}

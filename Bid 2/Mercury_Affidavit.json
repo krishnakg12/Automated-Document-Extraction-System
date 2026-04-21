@@ -1,0 +1,27 @@
+{
+  "Bid Number": null,
+  "Title": "MERCURY AFFIDAVIT",
+  "Due Date": null,
+  "Bid Submission Type": null,
+  "Term of Bid": null,
+  "Pre Bid Meeting": null,
+  "Installation": null,
+  "Bid Bond Requirement": null,
+  "Delivery Date": null,
+  "Payment Terms": null,
+  "Any Additional Documentation Required": [
+    "MERCURY AFFIDAVIT"
+  ],
+  "MFG for Registration": null,
+  "Contract or Cooperative to use": null,
+  "Model_no": null,
+  "Part_no": null,
+  "Product": [
+    "product(s)",
+    "product component"
+  ],
+  "contact_info": null,
+  "company_name": null,
+  "Bid Summary": "This document is a Mercury Affidavit, requiring an authorized representative of a business to declare whether product(s) offered in a bid contain mercury. If mercury is present, the specific product or component and the exact amount of mercury (with unit of measure) must be described. This affidavit is to be furnished to the procurement officer and is subject to the laws of the United States and the State of Maryland.",
+  "Product Specification": "MERCURY CONTENT INFORMATION: Declare if product(s) offered contain mercury. If yes, describe the product or product component that contains mercury and provide the amount of mercury, indicating the unit of measure."
+}

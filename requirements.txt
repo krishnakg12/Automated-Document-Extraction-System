@@ -1,0 +1,4 @@
+google-generativeai
+PyMuPDF
+beautifulsoup4
+pandas

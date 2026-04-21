@@ -1,0 +1,26 @@
+{
+  "Bid Number": null,
+  "Title": null,
+  "Due Date": null,
+  "Bid Submission Type": null,
+  "Term of Bid": null,
+  "Pre Bid Meeting": null,
+  "Installation": null,
+  "Bid Bond Requirement": null,
+  "Delivery Date": null,
+  "Payment Terms": null,
+  "Any Additional Documentation Required": [
+    "Proposal Affidavit",
+    "Contract Affidavit",
+    "Business registration/qualification documents (including resident agent and principal details)"
+  ],
+  "MFG for Registration": null,
+  "Contract or Cooperative to use": null,
+  "Model_no": null,
+  "Part_no": null,
+  "Product": null,
+  "contact_info": null,
+  "company_name": "State of Maryland or its agencies",
+  "Bid Summary": "This document is an affidavit outlining various legal and ethical compliance requirements for businesses seeking to contract with the State of Maryland, a county, or a municipal corporation. It covers affirmations regarding business registration and qualification, financial disclosure for contracts over $100,000, political contribution disclosure for contracts over $200,000, and a certification for maintaining a drug and alcohol-free workplace. It serves as a mandatory submission (Contract Affidavit) typically attached to a broader proposal or contract, reaffirming previous certifications.",
+  "Product Specification": null
+}
